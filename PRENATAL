@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prenatal Care Group Webpage</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f9f6f2;
+}
+
+header {
+    background-color: #6fa8a3;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background-color: #4f7f7b;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.home {
+    background-color: #ffffff;
+}
+
+.content {
+    background-color: #f3efe8;
+}
+
+.about {
+    background-color: #ffffff;
+}
+
+h1, h2 {
+    color: #4f7f7b;
+}
+
+.center {
+    text-align: center;
+}
+
+img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.author-box {
+    background-color: #e6f0ef;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #6fa8a3;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Prenatal Care Education Webpage</h1>
+<p>General Santos Medical School Foundation, Inc.</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#content">Content</a>
+<a href="#about">About the Authors</a>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home" class="home">
+
+<div class="center">
+<h2>Welcome to Our Prenatal Care Webpage</h2>
+
+<p>
+Prenatal care is essential for ensuring the health and safety of both the mother and the baby during pregnancy. 
+This webpage was created to provide clear, simple, and helpful information about prenatal care, its importance, 
+and what expectant mothers can expect during prenatal visits.
+</p>
+
+<p>
+Explore this webpage to learn about prenatal care schedules, procedures, medications, and other important health services.
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTENT PAGE -->
+<section id="content" class="content">
+
+<div class="center">
+<h2>Prenatal Care Infographic</h2>
+
+<p>
+Below is our educational infographic that summarizes important prenatal care information including visit schedules, procedures, and medications.
+</p>
+
+<figure>
+<img src="Prenatal.png" alt="Prenatal Care Infographic" style="max-width:600px; width:100%;">
+<figcaption style="margin-top:10px; font-size:14px; color:#555;">
+If the image does not appear, make sure the file name is exactly <strong>Prenatal.png</strong> and saved in the same folder as this HTML file.
+</figcaption>
+</figure>
+
+</div>
+
+</section>
+
+<!-- ABOUT PAGE -->
+<section id="about" class="about">
+
+<div class="center">
+<h2>About the Authors</h2>
+
+<p>
+This group webpage was created as part of an academic requirement to promote awareness and education about prenatal care.
+</p>
+
+<div class="author-box">
+
+<h3>Authors:</h3>
+
+<p>
+<strong>Judy Mae B. Miranda</strong><br>
+Student<br>
+General Santos Medical School Foundation, Inc.
+</p>
+
+<p>
+<strong>Danica Joy Loria</strong><br>
+Student<br>
+General Santos Medical School Foundation, Inc.
+</p>
+
+<p>
+<strong>Janelle Kate S. Noque</strong><br>
+Student<br>
+General Santos Medical School Foundation, Inc.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Prenatal Care Group Webpage | General Santos Medical School Foundation, Inc.</p>
+</footer>
+
+</body>
+
+</html>
